@@ -1,0 +1,1 @@
+A standard Windows batch script that flushes your network cache, releases your IP address, and resets your network adapter. This forces your computer to completely renegotiate its connection to the dorm network, which can sometimes grab a cleaner signal.
